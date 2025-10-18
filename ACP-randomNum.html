@@ -1,0 +1,17 @@
+<html>
+<head>
+    <title>Random Numbers</title>
+</head>
+<body>
+    <p>Create random numbers with <i>let</i>keyword and while loop</p>
+    <p id="demo"></p>
+    <script>
+        var text = "";
+        let num = 0;
+        while (num < 100) {
+            text += num + "<br>";
+            num++;
+        }
+        document.getElementById("demo").innerHTML = text;
+    </script>
+</html>
